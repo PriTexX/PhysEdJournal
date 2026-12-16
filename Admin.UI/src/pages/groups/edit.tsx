@@ -25,19 +25,19 @@ const fields = [
           <option key={0} value={2.5}>
             2.5
           </option>
-          <option key={0} value={2.5}>
+          <option key={0} value={2.7}>
             2.7
           </option>
           <option key={0} value={3.0}>
             3.0
           </option>
-          <option key={0} value={3.5}>
+          <option key={0} value={3.4}>
             3.4
           </option>
           <option key={0} value={3.5}>
             3.5
           </option>
-          <option key={0} value={3.5}>
+          <option key={0} value={3.7}>
             3.7
           </option>
           <option key={0} value={4.0}>

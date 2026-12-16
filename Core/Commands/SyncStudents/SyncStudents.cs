@@ -168,7 +168,7 @@ public class SyncStudentsCommand : ICommand<EmptyPayload, Unit>
         }
 
         await applicationContext
-            .Students.Where(s => !existingStudentsGuids.Contains(s.StudentGuid))
+            .Students.Where(s => s.IsActive && !existingStudentsGuids.Contains(s.StudentGuid))
             .ExecuteUpdateAsync(p => p.SetProperty(s => s.IsActive, false));
 
         _logger.LogInformation($"Finished {nameof(SyncStudentsCommand)}");
